@@ -1,0 +1,13 @@
+.app-shell { display: flex; flex-direction: column; height: 100vh; overflow: hidden; }
+.topbar { display: flex; align-items: center; justify-content: space-between; padding: 0.6rem 1.2rem; border-bottom: 1px solid var(--border); background: var(--surface); flex-shrink: 0; }
+.logo { display: flex; align-items: center; gap: 0.5rem; }
+.logo-hex { color: var(--accent); font-size: 1.1rem; }
+.logo-text { font-weight: 700; font-size: 0.95rem; letter-spacing: -0.02em; }
+.topbar-right { display: flex; align-items: center; gap: 1rem; }
+.topbar-hint { font-family: var(--mono); font-size: 0.65rem; color: var(--muted); }
+.batch-open-btn { background: var(--surface2); border: 1px solid var(--border2); color: var(--text); font-family: var(--mono); font-size: 0.7rem; padding: 5px 12px; border-radius: 5px; cursor: pointer; transition: all 0.15s; }
+.batch-open-btn:hover { border-color: var(--accent); color: var(--accent); }
+.layout { display: grid; grid-template-columns: 300px 380px 1fr; flex: 1; overflow: hidden; gap: 0; border-top: none; }
+.sidebar { display: flex; flex-direction: column; gap: 0.75rem; padding: 0.75rem; overflow-y: auto; border-right: 1px solid var(--border); background: var(--bg); }
+.request-pane { border-right: 1px solid var(--border); overflow: hidden; display: flex; flex-direction: column; }
+.detail-pane { overflow: hidden; display: flex; flex-direction: column; }
